@@ -1,5 +1,4 @@
-SternalBoard wiki:
-
+⋘────────────────────↠∗∗↞────────────────────⋙
 The plugin is really simple & efficient to work on large networks.
 
 Why should i use this plugin instead others?
@@ -32,5 +31,5 @@ Does SternalBoard have an developer api?
 Yes it does, you can use it to set scoreboards, delete them and animations.
 
 Join us to our [Discord](https://discord.gg/HhFxScZWAT), if you need more support.
-
+⋘────────────────────↠∗∗↞────────────────────⋙
 ![1d7ca6885bab6c5ed684b132907d437124bfafac](https://user-images.githubusercontent.com/76608233/158038314-aba149c6-29f3-4c35-8461-5808d51fedf1.png)
