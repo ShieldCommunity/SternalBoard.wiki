@@ -11,7 +11,7 @@ Why should i use this plugin instead others?
 
 Frecuent questions:
 
-**How do i enable animations, and will impact on my server performance?**
+#**How do i enable animations, and will impact on my server performance?**
 
 You must go to the configuration file called "config.yml", and activate the "animations" option.
 After that you should go to the file called "animated-scoreboard", and configure it to your liking.
