@@ -1,0 +1,1 @@
+You can see all the funcionalities of our plugin trougth the [Wiki](https://shieldcommunity.gitbook.io/welcome-to-gitbook/ingles/sternalboard-wiki)
